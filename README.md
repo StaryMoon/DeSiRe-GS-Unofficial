@@ -8,11 +8,30 @@
 [CVPR 2025]  
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c) ![License](https://img.shields.io/badge/License-MIT-green) ![Status](https://img.shields.io/badge/Unofficial-Reproduction-orange)
 
-[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Peng_DeSiRe-GS_4D_Street_Gaussians_for_Static-Dynamic_Decomposition_and_Surface_Reconstruction_for_Urban_Driving_Scenes_CVPR_2025_paper.html) · [Issues](https://github.com/StaryMoon/DeSiRe-GS-Unofficial/issues) · [Release](https://github.com/StaryMoon/DeSiRe-GS-Unofficial/releases)
+[Paper](https://arxiv.org/abs/2411.11921) · [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Peng_DeSiRe-GS_4D_Street_Gaussians_for_Static-Dynamic_Decomposition_and_Surface_Reconstruction_CVPR_2025_paper.pdf) · [Issues](https://github.com/StaryMoon/DeSiRe-GS-Unofficial/issues) · [Release](https://github.com/StaryMoon/DeSiRe-GS-Unofficial/releases)
 
 </div>
 
 > This is an **unofficial** implementation maintained by [@StaryMoon](https://github.com/StaryMoon). If this repository helps your reading, reproduction, or course project, please consider giving it a star and following my GitHub profile.
+
+## Paper / Project Preview
+
+<p align="center">
+  <img src="assets/paper-preview.png" alt="DeSiRe-GS-Unofficial paper or project page preview" width="900">
+</p>
+
+<sub>Image source: public paper PDF first-page screenshot, [CVF PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Peng_DeSiRe-GS_4D_Street_Gaussians_for_Static-Dynamic_Decomposition_and_Surface_Reconstruction_CVPR_2025_paper.pdf). Captured/organized on 2026-07-02. This repository is unofficial and is not affiliated with the paper authors.</sub>
+
+## At a Glance
+
+| Item | Details |
+|---|---|
+| Paper | DeSiRe-GS: 4D Street Gaussians for Static-Dynamic Decomposition and Surface Reconstruction for Urban Driving Scenes |
+| Venue / Source | CVPR 2025 |
+| Focus | This repository organizes a PyTorch implementation for DeSiRe-GS: 4D Street Gaussians for Static-Dynamic Decomposition and Surface Reconstruction for Urban Driving Scenes, focus... |
+| Repository type | Unofficial PyTorch reproduction starter |
+| Local entry point | `python scripts/smoke_test.py` |
+
 
 ## News
 
@@ -148,9 +167,9 @@ For copyright and license clarity, this repository links to the original paper f
 
 | Result Type | Paper Location | Source |
 |---|---|---|
-| Main quantitative comparison | Main paper tables | [CVF paper page](https://openaccess.thecvf.com/content/CVPR2025/html/Peng_DeSiRe-GS_4D_Street_Gaussians_for_Static-Dynamic_Decomposition_and_Surface_Reconstruction_for_Urban_Driving_Scenes_CVPR_2025_paper.html) |
-| Ablation study | Ablation / experiment section | [CVF paper page](https://openaccess.thecvf.com/content/CVPR2025/html/Peng_DeSiRe-GS_4D_Street_Gaussians_for_Static-Dynamic_Decomposition_and_Surface_Reconstruction_for_Urban_Driving_Scenes_CVPR_2025_paper.html) |
-| Qualitative examples | Main paper figures and supplemental material | [CVF paper page](https://openaccess.thecvf.com/content/CVPR2025/html/Peng_DeSiRe-GS_4D_Street_Gaussians_for_Static-Dynamic_Decomposition_and_Surface_Reconstruction_for_Urban_Driving_Scenes_CVPR_2025_paper.html) |
+| Main quantitative comparison | Main paper tables | [arXiv paper page](https://arxiv.org/abs/2411.11921) |
+| Ablation study | Ablation / experiment section | [arXiv paper page](https://arxiv.org/abs/2411.11921) |
+| Qualitative examples | Main paper figures and supplemental material | [CVF PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Peng_DeSiRe-GS_4D_Street_Gaussians_for_Static-Dynamic_Decomposition_and_Surface_Reconstruction_CVPR_2025_paper.pdf) |
 
 ## Reproduction Log
 
